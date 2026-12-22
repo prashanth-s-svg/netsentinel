@@ -103,6 +103,9 @@ class NetSentinelApp(App[None]):
             if self.config.simulate
             else (self.config.interface or self._available_interfaces[0])
         )
+        known_ifaces = {val for _, val in iface_options}
+        if default_iface not in known_ifaces:
+            iface_options.append((default_iface, default_iface))
 
         with Horizontal(id="control-bar"):
             yield Button("Start", id="btn-start", variant="success")
