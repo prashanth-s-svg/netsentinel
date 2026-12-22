@@ -255,7 +255,7 @@ class NetSentinelApp(App[None]):
             f"LOW:{sev.get('LOW', 0)} | Shown: {len(self._row_map)}/{len(self._events)} | "
             f"Last: {self._last_log_line[:60]}"
         )
-        self.query_one("#status-bar", Static).update(status_text)
+        self.query_one("#status-bar", Static).update(Text(status_text))
 
     # --- UI Event Handlers ---
 
