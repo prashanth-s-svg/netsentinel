@@ -1,0 +1,188 @@
+Screen {
+    background: #0b1117;
+    color: #e6edf3;
+}
+
+Header {
+    background: #101926;
+    color: #58a6ff;
+    text-style: bold;
+}
+
+Footer {
+    background: #101926;
+    color: #9fb1c6;
+}
+
+#control-bar {
+    height: auto;
+    min-height: 3;
+    padding: 0 1;
+    margin: 0 1;
+    background: #121a24;
+    border: round #273649;
+    align: left middle;
+}
+
+#control-bar Button {
+    margin-right: 1;
+    min-width: 10;
+}
+
+#mode-label {
+    margin: 0 1 0 1;
+    color: #9fb1c6;
+}
+
+#sim-switch {
+    margin-right: 1;
+}
+
+#iface-select {
+    width: 18;
+    margin-right: 1;
+}
+
+#filter-bar {
+    height: auto;
+    min-height: 3;
+    padding: 0 1;
+    margin: 0 1;
+    background: #121a24;
+    border: round #273649;
+    align: left middle;
+}
+
+#filter-input {
+    width: 1fr;
+    margin-right: 1;
+}
+
+#severity-select {
+    width: 16;
+    margin-right: 1;
+}
+
+#anomalies-label {
+    margin: 0 1 0 1;
+    color: #9fb1c6;
+}
+
+#kpi-strip {
+    height: 3;
+    margin: 0 1;
+    layout: horizontal;
+}
+
+.kpi-card {
+    width: 1fr;
+    height: 3;
+    content-align: center middle;
+    background: #121a24;
+    border: tall #273649;
+    margin-right: 1;
+    text-style: bold;
+}
+
+.kpi-card:last-of-type {
+    margin-right: 0;
+}
+
+#kpi-mode {
+    color: #56d364;
+}
+
+#kpi-rate {
+    color: #58a6ff;
+}
+
+#kpi-total {
+    color: #e6edf3;
+}
+
+#kpi-anomalies {
+    color: #f0883e;
+}
+
+#kpi-errors {
+    color: #ff7b72;
+}
+
+#telemetry-container {
+    height: 1fr;
+    margin: 0 1;
+    border: round #273649;
+    background: #0d141c;
+}
+
+#telemetry-table {
+    height: 1fr;
+    width: 1fr;
+    background: #0d141c;
+}
+
+#log-container {
+    height: 7;
+    margin: 0 1;
+    border: round #273649;
+    background: #0f1620;
+}
+
+#log-container.hidden {
+    display: none;
+}
+
+#log-title {
+    height: 1;
+    padding: 0 1;
+    background: #16202e;
+    color: #8b949e;
+    text-style: bold;
+}
+
+#event-log {
+    height: 1fr;
+    background: #0f1620;
+    padding: 0 1;
+}
+
+#status-bar {
+    height: 1;
+    padding: 0 2;
+    background: #16202e;
+    color: #c9d1d9;
+}
+
+/* Detail Inspector Modal */
+EventDetailModal {
+    align: center middle;
+    background: rgba(0, 0, 0, 0.72);
+}
+
+#detail-dialog {
+    width: 82%;
+    max-width: 100;
+    height: 80%;
+    background: #121a24;
+    border: double #58a6ff;
+    padding: 1 2;
+}
+
+#detail-title {
+    text-style: bold;
+    color: #58a6ff;
+    margin-bottom: 1;
+}
+
+#detail-scroll {
+    height: 1fr;
+    border: round #273649;
+    background: #0d141c;
+    padding: 1;
+    margin-bottom: 1;
+}
+
+#detail-close {
+    width: 18;
+    align-horizontal: right;
+}

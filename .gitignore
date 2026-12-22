@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime data & exported reports
+data/*.db
+data/*.db-wal
+data/*.db-shm
+exports/*.json
+exports/*.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
